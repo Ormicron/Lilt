@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="256" height="256">
+  <!-- 背景：现代化圆角矩形 -->
+  <rect width="512" height="512" rx="120" fill="#F5F5F7"/>
+  
+  <!-- 渐变定义：深蓝到亮青 -->
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0055FF" />
+      <stop offset="100%" stop-color="#00C3FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- 纯音频波形柱 (胶囊状，居中对称分布) -->
+  <!-- 第1根 (最左) -->
+  <rect x="96" y="216" width="48" height="80" rx="24" fill="url(#waveGrad)"/>
+  
+  <!-- 第2根 (左二) -->
+  <rect x="164" y="176" width="48" height="160" rx="24" fill="url(#waveGrad)"/>
+  
+  <!-- 第3根 (中心，最高) -->
+  <rect x="232" y="136" width="48" height="240" rx="24" fill="url(#waveGrad)"/>
+  
+  <!-- 第4根 (右二) -->
+  <rect x="300" y="166" width="48" height="180" rx="24" fill="url(#waveGrad)"/>
+  
+  <!-- 第5根 (最右) -->
+  <rect x="368" y="206" width="48" height="100" rx="24" fill="url(#waveGrad)"/>
+</svg>

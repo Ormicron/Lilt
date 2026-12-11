@@ -1,0 +1,21 @@
+[package]
+name = "Lilt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# UI backbone
+gpui-kit = "0.7"
+# Audio output + decoding
+rodio = "0.21"
+symphonia = { version = "0.5", features = ["mp3", "flac", "vorbis", "wav"] }
+# Tags / duration / embedded cover
+lofty = "0.22"
+# System tray (StatusNotifierItem over D-Bus)
+ksni = "0.2"
+# MPRIS D-Bus (media keys / desktop media integration)
+zbus = "5"
+# Recursive library scan
+walkdir = "2"
+# Cover bytes -> RGBA for the now-playing panel
+image = "0.25"
