@@ -37,6 +37,17 @@ tray) instead of X11-only tricks.
 - Closing the window sends it to the tray. Only the tray menu or MPRIS quits
   the process.
 
+## Install
+
+Each release carries `.deb` packages for amd64 and arm64:
+
+```sh
+sudo apt install ./lilt_*_amd64.deb
+```
+
+They install `/usr/bin/Lilt`, the desktop entry and the icon. There is no APT
+repository, so grab the file from the releases page.
+
 ## Build
 
 Rust 1.85 or newer (the crate uses edition 2024), a Linux desktop and working

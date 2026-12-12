@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Lilt
+GenericName=Music Player
+Comment=Minimal local music player
+Comment[zh_CN]=极简本地音乐播放器
+Exec=/usr/bin/Lilt
+Icon=lilt
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=music;player;audio;
+StartupNotify=false
+StartupWMClass=Lilt
